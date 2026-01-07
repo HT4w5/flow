@@ -1,4 +1,4 @@
-package nodes
+package flow
 
 import "errors"
 

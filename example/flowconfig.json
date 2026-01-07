@@ -1,0 +1,25 @@
+[
+    {
+        "tag": "strip_prefix",
+        "params": {
+            "prefix": "prefix_"
+        }
+    },
+    {
+        "tag": "if_equals",
+        "params": {
+            "str": "upper"
+        },
+        "subseq": [
+            {
+                "tag": "to_upper"
+            },
+            {
+                "tag": "exit"
+            }
+        ]
+    },
+    {
+        "tag": "to_lower"
+    }
+]
